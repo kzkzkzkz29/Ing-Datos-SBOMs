@@ -1,0 +1,60 @@
+{
+  "total_vulnerabilities": 4,
+  "vulnerabilities_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 4
+  },
+  "vulnerabilities": [
+    {
+      "package_name": "addressable",
+      "current_version": "2.8.7",
+      "vuln_id": "GHSA-h27x-rffw-24p4",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Addressable has a Regular Expression Denial of Service in Addressable templates",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "activesupport",
+      "current_version": "7.2.1",
+      "vuln_id": "GHSA-2j26-frm8-cmj9",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Rails Active Support has a possible DoS vulnerability in its number helpers",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "activesupport",
+      "current_version": "7.2.1",
+      "vuln_id": "GHSA-cg4j-q9v8-6v38",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Rails Active Support has a possible ReDoS vulnerability in number_to_delimited",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "activesupport",
+      "current_version": "7.2.1",
+      "vuln_id": "GHSA-89vf-4333-qx8v",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Rails Active Support has a possible XSS vulnerability in SafeBuffer#%",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    }
+  ],
+  "grype_metadata": {
+    "grype_version": "unknown",
+    "db_location": "",
+    "scanned_path": "/workspaces/ciberseguridad_2026/data/repos/expressjs.com"
+  }
+}

@@ -1,0 +1,2519 @@
+{
+  "artifacts": [
+    {
+      "id": "59ecf4b4a0ff4e7f",
+      "name": "@expressjs/back-redirect-deprecated",
+      "version": "1.0.0",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/package-lock.json",
+              "accessPath": "/package-lock.json",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back-redirect-deprecated:\\@expressjs\\/back-redirect-deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back-redirect-deprecated:\\@expressjs\\/back_redirect_deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back_redirect_deprecated:\\@expressjs\\/back-redirect-deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back_redirect_deprecated:\\@expressjs\\/back_redirect_deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back-redirect:\\@expressjs\\/back-redirect-deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back-redirect:\\@expressjs\\/back_redirect_deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back_redirect:\\@expressjs\\/back-redirect-deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back_redirect:\\@expressjs\\/back_redirect_deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back:\\@expressjs\\/back-redirect-deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back:\\@expressjs\\/back_redirect_deprecated:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/back-redirect-deprecated@1.0.0",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "5824369fc0c57fb8",
+      "name": "@expressjs/back-redirect-deprecated",
+      "version": "UNKNOWN",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back-redirect-deprecated:\\@expressjs\\/back-redirect-deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back-redirect-deprecated:\\@expressjs\\/back_redirect_deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back_redirect_deprecated:\\@expressjs\\/back-redirect-deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back_redirect_deprecated:\\@expressjs\\/back_redirect_deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back-redirect:\\@expressjs\\/back-redirect-deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back-redirect:\\@expressjs\\/back_redirect_deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back_redirect:\\@expressjs\\/back-redirect-deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back_redirect:\\@expressjs\\/back_redirect_deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back:\\@expressjs\\/back-redirect-deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/back:\\@expressjs\\/back_redirect_deprecated:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/back-redirect-deprecated",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "codemods/back-redirect-deprecated",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "f83fa02f89f8bc6a",
+      "name": "@expressjs/camelcase-sendfile",
+      "version": "1.0.0",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/package-lock.json",
+              "accessPath": "/package-lock.json",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase-sendfile:\\@expressjs\\/camelcase-sendfile:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase-sendfile:\\@expressjs\\/camelcase_sendfile:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase_sendfile:\\@expressjs\\/camelcase-sendfile:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase_sendfile:\\@expressjs\\/camelcase_sendfile:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase:\\@expressjs\\/camelcase-sendfile:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase:\\@expressjs\\/camelcase_sendfile:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/camelcase-sendfile@1.0.0",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "b2622d80c3ab9e57",
+      "name": "@expressjs/camelcase-sendfile",
+      "version": "UNKNOWN",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase-sendfile:\\@expressjs\\/camelcase-sendfile:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase-sendfile:\\@expressjs\\/camelcase_sendfile:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase_sendfile:\\@expressjs\\/camelcase-sendfile:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase_sendfile:\\@expressjs\\/camelcase_sendfile:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase:\\@expressjs\\/camelcase-sendfile:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/camelcase:\\@expressjs\\/camelcase_sendfile:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/camelcase-sendfile",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "codemods/camelcase-sendfile",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "f067fed11505fcd1",
+      "name": "@expressjs/codemod",
+      "version": "UNKNOWN",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/package-lock.json",
+              "accessPath": "/package-lock.json",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/codemod:\\@expressjs\\/codemod:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/codemod",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "bdd530cff60d6bb8",
+      "name": "@expressjs/explicit-request-params",
+      "version": "1.0.0",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/package-lock.json",
+              "accessPath": "/package-lock.json",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit-request-params:\\@expressjs\\/explicit-request-params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit-request-params:\\@expressjs\\/explicit_request_params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit_request_params:\\@expressjs\\/explicit-request-params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit_request_params:\\@expressjs\\/explicit_request_params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit-request:\\@expressjs\\/explicit-request-params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit-request:\\@expressjs\\/explicit_request_params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit_request:\\@expressjs\\/explicit-request-params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit_request:\\@expressjs\\/explicit_request_params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit:\\@expressjs\\/explicit-request-params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit:\\@expressjs\\/explicit_request_params:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/explicit-request-params@1.0.0",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "9a41d7f42d3a4c69",
+      "name": "@expressjs/explicit-request-params",
+      "version": "UNKNOWN",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit-request-params:\\@expressjs\\/explicit-request-params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit-request-params:\\@expressjs\\/explicit_request_params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit_request_params:\\@expressjs\\/explicit-request-params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit_request_params:\\@expressjs\\/explicit_request_params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit-request:\\@expressjs\\/explicit-request-params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit-request:\\@expressjs\\/explicit_request_params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit_request:\\@expressjs\\/explicit-request-params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit_request:\\@expressjs\\/explicit_request_params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit:\\@expressjs\\/explicit-request-params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/explicit:\\@expressjs\\/explicit_request_params:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/explicit-request-params",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "codemods/explicit-request-params",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "39af2b54c83014ec",
+      "name": "@expressjs/pluralize-method-names",
+      "version": "1.0.0",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/package-lock.json",
+              "accessPath": "/package-lock.json",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize-method-names:\\@expressjs\\/pluralize-method-names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize-method-names:\\@expressjs\\/pluralize_method_names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize_method_names:\\@expressjs\\/pluralize-method-names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize_method_names:\\@expressjs\\/pluralize_method_names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize-method:\\@expressjs\\/pluralize-method-names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize-method:\\@expressjs\\/pluralize_method_names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize_method:\\@expressjs\\/pluralize-method-names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize_method:\\@expressjs\\/pluralize_method_names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize:\\@expressjs\\/pluralize-method-names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize:\\@expressjs\\/pluralize_method_names:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/pluralize-method-names@1.0.0",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "846676f98cdf48f4",
+      "name": "@expressjs/pluralize-method-names",
+      "version": "UNKNOWN",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize-method-names:\\@expressjs\\/pluralize-method-names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize-method-names:\\@expressjs\\/pluralize_method_names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize_method_names:\\@expressjs\\/pluralize-method-names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize_method_names:\\@expressjs\\/pluralize_method_names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize-method:\\@expressjs\\/pluralize-method-names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize-method:\\@expressjs\\/pluralize_method_names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize_method:\\@expressjs\\/pluralize-method-names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize_method:\\@expressjs\\/pluralize_method_names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize:\\@expressjs\\/pluralize-method-names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/pluralize:\\@expressjs\\/pluralize_method_names:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/pluralize-method-names",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "codemods/pluralize-method-names",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "5ebe83887b42229c",
+      "name": "@expressjs/redirect-arg-order",
+      "version": "1.0.0",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/package-lock.json",
+              "accessPath": "/package-lock.json",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect-arg-order:\\@expressjs\\/redirect-arg-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect-arg-order:\\@expressjs\\/redirect_arg_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect_arg_order:\\@expressjs\\/redirect-arg-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect_arg_order:\\@expressjs\\/redirect_arg_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect-arg:\\@expressjs\\/redirect-arg-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect-arg:\\@expressjs\\/redirect_arg_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect_arg:\\@expressjs\\/redirect-arg-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect_arg:\\@expressjs\\/redirect_arg_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect:\\@expressjs\\/redirect-arg-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect:\\@expressjs\\/redirect_arg_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/redirect-arg-order@1.0.0",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "a45fce05dcf8fcb1",
+      "name": "@expressjs/redirect-arg-order",
+      "version": "UNKNOWN",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect-arg-order:\\@expressjs\\/redirect-arg-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect-arg-order:\\@expressjs\\/redirect_arg_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect_arg_order:\\@expressjs\\/redirect-arg-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect_arg_order:\\@expressjs\\/redirect_arg_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect-arg:\\@expressjs\\/redirect-arg-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect-arg:\\@expressjs\\/redirect_arg_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect_arg:\\@expressjs\\/redirect-arg-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect_arg:\\@expressjs\\/redirect_arg_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect:\\@expressjs\\/redirect-arg-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/redirect:\\@expressjs\\/redirect_arg_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/redirect-arg-order",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "codemods/redirect-arg-order",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "97f830d7ecc8fc3d",
+      "name": "@expressjs/route-del-to-delete",
+      "version": "1.0.0",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/package-lock.json",
+              "accessPath": "/package-lock.json",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del-to-delete:\\@expressjs\\/route-del-to-delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del-to-delete:\\@expressjs\\/route_del_to_delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del_to_delete:\\@expressjs\\/route-del-to-delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del_to_delete:\\@expressjs\\/route_del_to_delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del-to:\\@expressjs\\/route-del-to-delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del-to:\\@expressjs\\/route_del_to_delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del_to:\\@expressjs\\/route-del-to-delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del_to:\\@expressjs\\/route_del_to_delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del:\\@expressjs\\/route-del-to-delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del:\\@expressjs\\/route_del_to_delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del:\\@expressjs\\/route-del-to-delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del:\\@expressjs\\/route_del_to_delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route:\\@expressjs\\/route-del-to-delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route:\\@expressjs\\/route_del_to_delete:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/route-del-to-delete@1.0.0",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "18ec8418eafe2d22",
+      "name": "@expressjs/route-del-to-delete",
+      "version": "UNKNOWN",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del-to-delete:\\@expressjs\\/route-del-to-delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del-to-delete:\\@expressjs\\/route_del_to_delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del_to_delete:\\@expressjs\\/route-del-to-delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del_to_delete:\\@expressjs\\/route_del_to_delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del-to:\\@expressjs\\/route-del-to-delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del-to:\\@expressjs\\/route_del_to_delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del_to:\\@expressjs\\/route-del-to-delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del_to:\\@expressjs\\/route_del_to_delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del:\\@expressjs\\/route-del-to-delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route-del:\\@expressjs\\/route_del_to_delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del:\\@expressjs\\/route-del-to-delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route_del:\\@expressjs\\/route_del_to_delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route:\\@expressjs\\/route-del-to-delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/route:\\@expressjs\\/route_del_to_delete:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/route-del-to-delete",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "codemods/route-del-to-delete",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "80bc2bfc9e92d978",
+      "name": "@expressjs/status-send-order",
+      "version": "1.0.0",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/package-lock.json",
+              "accessPath": "/package-lock.json",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status-send-order:\\@expressjs\\/status-send-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status-send-order:\\@expressjs\\/status_send_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status_send_order:\\@expressjs\\/status-send-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status_send_order:\\@expressjs\\/status_send_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status-send:\\@expressjs\\/status-send-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status-send:\\@expressjs\\/status_send_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status_send:\\@expressjs\\/status-send-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status_send:\\@expressjs\\/status_send_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status:\\@expressjs\\/status-send-order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status:\\@expressjs\\/status_send_order:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/status-send-order@1.0.0",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "6b3615d06d80b9ba",
+      "name": "@expressjs/status-send-order",
+      "version": "UNKNOWN",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status-send-order:\\@expressjs\\/status-send-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status-send-order:\\@expressjs\\/status_send_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status_send_order:\\@expressjs\\/status-send-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status_send_order:\\@expressjs\\/status_send_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status-send:\\@expressjs\\/status-send-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status-send:\\@expressjs\\/status_send_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status_send:\\@expressjs\\/status-send-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status_send:\\@expressjs\\/status_send_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status:\\@expressjs\\/status-send-order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/status:\\@expressjs\\/status_send_order:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/status-send-order",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "codemods/status-send-order",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "051c150a568fd73a",
+      "name": "@expressjs/v5-migration-recipe",
+      "version": "1.0.0",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [
+        {
+          "value": "MIT",
+          "spdxExpression": "MIT",
+          "type": "declared",
+          "urls": [],
+          "locations": [
+            {
+              "path": "/package-lock.json",
+              "accessPath": "/package-lock.json",
+              "annotations": {
+                "evidence": "primary"
+              }
+            }
+          ]
+        }
+      ],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5-migration-recipe:\\@expressjs\\/v5-migration-recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5-migration-recipe:\\@expressjs\\/v5_migration_recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5_migration_recipe:\\@expressjs\\/v5-migration-recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5_migration_recipe:\\@expressjs\\/v5_migration_recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5-migration:\\@expressjs\\/v5-migration-recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5-migration:\\@expressjs\\/v5_migration_recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5_migration:\\@expressjs\\/v5-migration-recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5_migration:\\@expressjs\\/v5_migration_recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5:\\@expressjs\\/v5-migration-recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5:\\@expressjs\\/v5_migration_recipe:1.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/v5-migration-recipe@1.0.0",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "4af85ead1d0c9a76",
+      "name": "@expressjs/v5-migration-recipe",
+      "version": "UNKNOWN",
+      "type": "npm",
+      "foundBy": "javascript-lock-cataloger",
+      "locations": [
+        {
+          "path": "/package-lock.json",
+          "accessPath": "/package-lock.json",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "javascript",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5-migration-recipe:\\@expressjs\\/v5-migration-recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5-migration-recipe:\\@expressjs\\/v5_migration_recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5_migration_recipe:\\@expressjs\\/v5-migration-recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5_migration_recipe:\\@expressjs\\/v5_migration_recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5-migration:\\@expressjs\\/v5-migration-recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5-migration:\\@expressjs\\/v5_migration_recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5_migration:\\@expressjs\\/v5-migration-recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5_migration:\\@expressjs\\/v5_migration_recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5:\\@expressjs\\/v5-migration-recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:\\@expressjs\\/v5:\\@expressjs\\/v5_migration_recipe:*:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:npm/%40expressjs/v5-migration-recipe",
+      "metadataType": "javascript-npm-package-lock-entry",
+      "metadata": {
+        "resolved": "codemods/v5-migration-recipe",
+        "integrity": "",
+        "dependencies": null
+      }
+    },
+    {
+      "id": "c19a5b6f72e20867",
+      "name": "actions/checkout",
+      "version": "v4.1.2",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/scorecard.yml",
+          "accessPath": "/.github/workflows/scorecard.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v4.1.2:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/actions/checkout@v4.1.2",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
+        "comment": "v4.1.2"
+      }
+    },
+    {
+      "id": "1c10e7b3d50374ca",
+      "name": "actions/checkout",
+      "version": "v6.0.2",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/ci.yml",
+          "accessPath": "/.github/workflows/ci.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v6.0.2:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/actions/checkout@v6.0.2",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
+        "comment": "v6.0.2"
+      }
+    },
+    {
+      "id": "db145f0c74b08b12",
+      "name": "actions/checkout",
+      "version": "v6.0.2",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/codeql.yml",
+          "accessPath": "/.github/workflows/codeql.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v6.0.2:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/actions/checkout@v6.0.2",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
+        "comment": "v6.0.2"
+      }
+    },
+    {
+      "id": "d2b8905fc22b9492",
+      "name": "actions/checkout",
+      "version": "v6.0.2",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/publish.yml",
+          "accessPath": "/.github/workflows/publish.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:actions\\/checkout:actions\\/checkout:v6.0.2:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/actions/checkout@v6.0.2",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd",
+        "comment": "v6.0.2"
+      }
+    },
+    {
+      "id": "cfda457232239fd1",
+      "name": "actions/setup-node",
+      "version": "v6.1.0",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/publish.yml",
+          "accessPath": "/.github/workflows/publish.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v6.1.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v6.1.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v6.1.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v6.1.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v6.1.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v6.1.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/actions/setup-node@v6.1.0",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "actions/setup-node@54045abd5dcd3b0fee9ca02fa24c57545834c9cc",
+        "comment": "v6.1.0"
+      }
+    },
+    {
+      "id": "b44c39c1be9981a3",
+      "name": "actions/setup-node",
+      "version": "v6.2.0",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/ci.yml",
+          "accessPath": "/.github/workflows/ci.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup-node:v6.2.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup-node:actions\\/setup_node:v6.2.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup_node:actions\\/setup-node:v6.2.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup_node:actions\\/setup_node:v6.2.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup:actions\\/setup-node:v6.2.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/setup:actions\\/setup_node:v6.2.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/actions/setup-node@v6.2.0",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "actions/setup-node@v6.2.0"
+      }
+    },
+    {
+      "id": "bac53fce79422c1f",
+      "name": "actions/upload-artifact",
+      "version": "v7.0.0",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/scorecard.yml",
+          "accessPath": "/.github/workflows/scorecard.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload-artifact:v7.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/upload-artifact:actions\\/upload_artifact:v7.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload-artifact:v7.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/upload_artifact:actions\\/upload_artifact:v7.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/upload:actions\\/upload-artifact:v7.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:actions\\/upload:actions\\/upload_artifact:v7.0.0:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/actions/upload-artifact@v7.0.0",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f",
+        "comment": "v7.0.0"
+      }
+    },
+    {
+      "id": "7f679b92ce194106",
+      "name": "codemod/publish-action",
+      "version": "dd6c8dbc5ceb1a6146feba41481d88b43da50024",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/publish.yml",
+          "accessPath": "/.github/workflows/publish.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:codemod\\/publish-action:codemod\\/publish-action:dd6c8dbc5ceb1a6146feba41481d88b43da50024:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:codemod\\/publish-action:codemod\\/publish_action:dd6c8dbc5ceb1a6146feba41481d88b43da50024:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:codemod\\/publish_action:codemod\\/publish-action:dd6c8dbc5ceb1a6146feba41481d88b43da50024:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:codemod\\/publish_action:codemod\\/publish_action:dd6c8dbc5ceb1a6146feba41481d88b43da50024:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:codemod\\/publish:codemod\\/publish-action:dd6c8dbc5ceb1a6146feba41481d88b43da50024:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:codemod\\/publish:codemod\\/publish_action:dd6c8dbc5ceb1a6146feba41481d88b43da50024:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/codemod/publish-action@dd6c8dbc5ceb1a6146feba41481d88b43da50024",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "codemod/publish-action@dd6c8dbc5ceb1a6146feba41481d88b43da50024",
+        "comment": "v1"
+      }
+    },
+    {
+      "id": "4bc8efbafaa05d10",
+      "name": "github/codeql-action/analyze",
+      "version": "v4.32.4",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/codeql.yml",
+          "accessPath": "/.github/workflows/codeql.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql-action\\/analyze:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql-action\\/analyze:github\\/codeql_action\\/analyze:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql-action\\/analyze:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql_action\\/analyze:github\\/codeql_action\\/analyze:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/analyze:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/analyze:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/github/codeql-action@v4.32.4#analyze",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "github/codeql-action/analyze@89a39a4e59826350b863aa6b6252a07ad50cf83e",
+        "comment": "v4.32.4"
+      }
+    },
+    {
+      "id": "2d92b4e793d17d9c",
+      "name": "github/codeql-action/init",
+      "version": "v4.32.4",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/codeql.yml",
+          "accessPath": "/.github/workflows/codeql.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql-action\\/init:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql-action\\/init:github\\/codeql_action\\/init:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql-action\\/init:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql_action\\/init:github\\/codeql_action\\/init:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/init:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/init:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/github/codeql-action@v4.32.4#init",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "github/codeql-action/init@89a39a4e59826350b863aa6b6252a07ad50cf83e",
+        "comment": "v4.32.4"
+      }
+    },
+    {
+      "id": "6aeb5a5fb1ed35ee",
+      "name": "github/codeql-action/upload-sarif",
+      "version": "v4.32.4",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/scorecard.yml",
+          "accessPath": "/.github/workflows/scorecard.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql-action\\/upload-sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload-sarif:github\\/codeql_action\\/upload_sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql-action\\/upload-sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql_action\\/upload_sarif:github\\/codeql_action\\/upload_sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql-action\\/upload-sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql-action\\/upload:github\\/codeql_action\\/upload_sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql-action\\/upload-sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql_action\\/upload:github\\/codeql_action\\/upload_sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql:github\\/codeql-action\\/upload-sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:github\\/codeql:github\\/codeql_action\\/upload_sarif:v4.32.4:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/github/codeql-action@v4.32.4#upload-sarif",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "github/codeql-action/upload-sarif@89a39a4e59826350b863aa6b6252a07ad50cf83e",
+        "comment": "v4.32.4"
+      }
+    },
+    {
+      "id": "142bdff2ea5952fc",
+      "name": "ossf/scorecard-action",
+      "version": "v2.4.3",
+      "type": "github-action",
+      "foundBy": "github-actions-usage-cataloger",
+      "locations": [
+        {
+          "path": "/.github/workflows/scorecard.yml",
+          "accessPath": "/.github/workflows/scorecard.yml",
+          "annotations": {
+            "evidence": "primary"
+          }
+        }
+      ],
+      "licenses": [],
+      "language": "",
+      "cpes": [
+        {
+          "cpe": "cpe:2.3:a:ossf\\/scorecard-action:ossf\\/scorecard-action:v2.4.3:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:ossf\\/scorecard-action:ossf\\/scorecard_action:v2.4.3:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:ossf\\/scorecard_action:ossf\\/scorecard-action:v2.4.3:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:ossf\\/scorecard_action:ossf\\/scorecard_action:v2.4.3:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:ossf\\/scorecard:ossf\\/scorecard-action:v2.4.3:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        },
+        {
+          "cpe": "cpe:2.3:a:ossf\\/scorecard:ossf\\/scorecard_action:v2.4.3:*:*:*:*:*:*:*",
+          "source": "syft-generated"
+        }
+      ],
+      "purl": "pkg:github/ossf/scorecard-action@v2.4.3",
+      "metadataType": "github-actions-use-statement",
+      "metadata": {
+        "value": "ossf/scorecard-action@4eaacf0543bb3f2c246792bd56e8cdeffafb205a",
+        "comment": "v2.4.3"
+      }
+    }
+  ],
+  "artifactRelationships": [
+    {
+      "parent": "051c150a568fd73a",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "142bdff2ea5952fc",
+      "child": "f175f3b2ff568407",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "18ec8418eafe2d22",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "1c10e7b3d50374ca",
+      "child": "7561d461b00ff11d",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "2d92b4e793d17d9c",
+      "child": "f4fe0eee66e1ba99",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "39af2b54c83014ec",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "4af85ead1d0c9a76",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "4bc8efbafaa05d10",
+      "child": "f4fe0eee66e1ba99",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "5824369fc0c57fb8",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "59ecf4b4a0ff4e7f",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "5ebe83887b42229c",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "6aeb5a5fb1ed35ee",
+      "child": "f175f3b2ff568407",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "6b3615d06d80b9ba",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "7f679b92ce194106",
+      "child": "c4f6fe4c99130525",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "80bc2bfc9e92d978",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "846676f98cdf48f4",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "97f830d7ecc8fc3d",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "9a41d7f42d3a4c69",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "a45fce05dcf8fcb1",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "b2622d80c3ab9e57",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "b44c39c1be9981a3",
+      "child": "7561d461b00ff11d",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "bac53fce79422c1f",
+      "child": "f175f3b2ff568407",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "bdd530cff60d6bb8",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "c19a5b6f72e20867",
+      "child": "f175f3b2ff568407",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "cfda457232239fd1",
+      "child": "c4f6fe4c99130525",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "d2b8905fc22b9492",
+      "child": "c4f6fe4c99130525",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "db145f0c74b08b12",
+      "child": "f4fe0eee66e1ba99",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "051c150a568fd73a",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "142bdff2ea5952fc",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "18ec8418eafe2d22",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "1c10e7b3d50374ca",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "2d92b4e793d17d9c",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "39af2b54c83014ec",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "4af85ead1d0c9a76",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "4bc8efbafaa05d10",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "5824369fc0c57fb8",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "59ecf4b4a0ff4e7f",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "5ebe83887b42229c",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "6aeb5a5fb1ed35ee",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "6b3615d06d80b9ba",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "7f679b92ce194106",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "80bc2bfc9e92d978",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "846676f98cdf48f4",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "97f830d7ecc8fc3d",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "9a41d7f42d3a4c69",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "a45fce05dcf8fcb1",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "b2622d80c3ab9e57",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "b44c39c1be9981a3",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "bac53fce79422c1f",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "bdd530cff60d6bb8",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "c19a5b6f72e20867",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "cfda457232239fd1",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "d2b8905fc22b9492",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "db145f0c74b08b12",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "f067fed11505fcd1",
+      "type": "contains"
+    },
+    {
+      "parent": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+      "child": "f83fa02f89f8bc6a",
+      "type": "contains"
+    },
+    {
+      "parent": "f067fed11505fcd1",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    },
+    {
+      "parent": "f83fa02f89f8bc6a",
+      "child": "fd71c2238fc07657",
+      "type": "evident-by",
+      "metadata": {
+        "kind": "primary"
+      }
+    }
+  ],
+  "files": [
+    {
+      "id": "7561d461b00ff11d",
+      "location": {
+        "path": "/.github/workflows/ci.yml"
+      },
+      "metadata": {
+        "mode": 644,
+        "type": "RegularFile",
+        "userID": 1000,
+        "groupID": 1000,
+        "mimeType": "text/plain",
+        "size": 1940
+      },
+      "digests": [
+        {
+          "algorithm": "sha1",
+          "value": "081cfe3cc8615f5f1a8e0459bc0d80d02e3612b9"
+        },
+        {
+          "algorithm": "sha256",
+          "value": "bd5e9ac20c933d4d80f9cef9a8bbf873ffe0b3c8061a5c881373d24966d5a07d"
+        }
+      ]
+    },
+    {
+      "id": "f4fe0eee66e1ba99",
+      "location": {
+        "path": "/.github/workflows/codeql.yml"
+      },
+      "metadata": {
+        "mode": 644,
+        "type": "RegularFile",
+        "userID": 1000,
+        "groupID": 1000,
+        "mimeType": "text/plain",
+        "size": 2464
+      },
+      "digests": [
+        {
+          "algorithm": "sha1",
+          "value": "bf030ab67c54c27605cb334fd948c20afc50834d"
+        },
+        {
+          "algorithm": "sha256",
+          "value": "d8775789d8d386ad6a5bda4013c2b240ac3854f52f82abd9efa8fc7b3533b41f"
+        }
+      ]
+    },
+    {
+      "id": "c4f6fe4c99130525",
+      "location": {
+        "path": "/.github/workflows/publish.yml"
+      },
+      "metadata": {
+        "mode": 644,
+        "type": "RegularFile",
+        "userID": 1000,
+        "groupID": 1000,
+        "mimeType": "text/plain",
+        "size": 4467
+      },
+      "digests": [
+        {
+          "algorithm": "sha1",
+          "value": "563e24f7f935a8732a8384a46ca4deac64e0d875"
+        },
+        {
+          "algorithm": "sha256",
+          "value": "1f87749a33d8157380dd1c1446decfd9454f7e0b8e06b2a9305c3c7165e55be2"
+        }
+      ]
+    },
+    {
+      "id": "f175f3b2ff568407",
+      "location": {
+        "path": "/.github/workflows/scorecard.yml"
+      },
+      "metadata": {
+        "mode": 644,
+        "type": "RegularFile",
+        "userID": 1000,
+        "groupID": 1000,
+        "mimeType": "text/plain",
+        "size": 2855
+      },
+      "digests": [
+        {
+          "algorithm": "sha1",
+          "value": "68faeb5950f785127dc388e109c97538a220b14d"
+        },
+        {
+          "algorithm": "sha256",
+          "value": "227d4f52842e94c4b94ed58d0c340aa82b85cd5f6963faad079e24bb2d76a89f"
+        }
+      ]
+    },
+    {
+      "id": "fd71c2238fc07657",
+      "location": {
+        "path": "/package-lock.json"
+      },
+      "metadata": {
+        "mode": 644,
+        "type": "RegularFile",
+        "userID": 1000,
+        "groupID": 1000,
+        "mimeType": "application/json",
+        "size": 9494
+      },
+      "digests": [
+        {
+          "algorithm": "sha1",
+          "value": "9f73d03398d3b54595c0f771e867241160e3bc70"
+        },
+        {
+          "algorithm": "sha256",
+          "value": "6ea98e4870774bd4fa26076e5ef99b0177e3e70fce60a818bdb8ef7908afeb48"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "id": "e88298e57c069ae92a63245918ea3683b084687a46174e3cbd8ff07bb9e259ee",
+    "name": "/workspaces/ciberseguridad_2026/data/repos/codemod",
+    "version": "",
+    "type": "directory",
+    "metadata": {
+      "path": "/workspaces/ciberseguridad_2026/data/repos/codemod"
+    }
+  },
+  "distro": {},
+  "descriptor": {
+    "name": "syft",
+    "version": "1.42.4",
+    "configuration": {
+      "catalogers": {
+        "requested": {
+          "default": [
+            "directory",
+            "file"
+          ]
+        },
+        "used": [
+          "alpm-db-cataloger",
+          "apk-db-cataloger",
+          "binary-classifier-cataloger",
+          "cargo-auditable-binary-cataloger",
+          "cocoapods-cataloger",
+          "conan-cataloger",
+          "conda-meta-cataloger",
+          "dart-pubspec-cataloger",
+          "dart-pubspec-lock-cataloger",
+          "deb-archive-cataloger",
+          "dotnet-deps-binary-cataloger",
+          "dotnet-packages-lock-cataloger",
+          "dpkg-db-cataloger",
+          "elf-binary-package-cataloger",
+          "elixir-mix-lock-cataloger",
+          "erlang-otp-application-cataloger",
+          "erlang-rebar-lock-cataloger",
+          "file-content-cataloger",
+          "file-digest-cataloger",
+          "file-executable-cataloger",
+          "file-metadata-cataloger",
+          "gguf-cataloger",
+          "github-action-workflow-usage-cataloger",
+          "github-actions-usage-cataloger",
+          "go-module-binary-cataloger",
+          "go-module-file-cataloger",
+          "graalvm-native-image-cataloger",
+          "haskell-cataloger",
+          "homebrew-cataloger",
+          "java-archive-cataloger",
+          "java-gradle-lockfile-cataloger",
+          "java-jvm-cataloger",
+          "java-pom-cataloger",
+          "javascript-lock-cataloger",
+          "linux-kernel-cataloger",
+          "lua-rock-cataloger",
+          "nix-cataloger",
+          "opam-cataloger",
+          "pe-binary-package-cataloger",
+          "php-composer-lock-cataloger",
+          "php-interpreter-cataloger",
+          "php-pear-serialized-cataloger",
+          "portage-cataloger",
+          "python-installed-package-cataloger",
+          "python-package-cataloger",
+          "r-package-cataloger",
+          "rpm-archive-cataloger",
+          "rpm-db-cataloger",
+          "ruby-gemfile-cataloger",
+          "ruby-gemspec-cataloger",
+          "rust-cargo-lock-cataloger",
+          "snap-cataloger",
+          "swift-package-manager-cataloger",
+          "swipl-pack-cataloger",
+          "terraform-lock-cataloger",
+          "wordpress-plugins-cataloger"
+        ]
+      },
+      "data-generation": {
+        "generate-cpes": true
+      },
+      "files": {
+        "content": {
+          "globs": null,
+          "skip-files-above-size": 0
+        },
+        "hashers": [
+          "sha-1",
+          "sha-256"
+        ],
+        "selection": "owned-by-package"
+      },
+      "licenses": {
+        "coverage": 75,
+        "include-content": "none"
+      },
+      "packages": {
+        "binary": [
+          "python-binary",
+          "python-binary-lib",
+          "pypy-binary-lib",
+          "go-binary",
+          "julia-binary",
+          "helm",
+          "redis-binary",
+          "valkey-binary",
+          "nodejs-binary",
+          "busybox-binary",
+          "util-linux-binary",
+          "haproxy-binary",
+          "perl-binary",
+          "php-composer-binary",
+          "httpd-binary",
+          "memcached-binary",
+          "traefik-binary",
+          "arangodb-binary",
+          "postgresql-binary",
+          "mysql-binary",
+          "mysql-binary",
+          "mysql-binary",
+          "xtrabackup-binary",
+          "mariadb-binary",
+          "rust-standard-library-linux",
+          "rust-standard-library-macos",
+          "ruby-binary",
+          "erlang-binary",
+          "erlang-alpine-binary",
+          "erlang-library",
+          "swipl-binary",
+          "dart-binary",
+          "haskell-ghc-binary",
+          "haskell-cabal-binary",
+          "haskell-stack-binary",
+          "consul-binary",
+          "hashicorp-vault-binary",
+          "nginx-binary",
+          "bash-binary",
+          "openssl-binary",
+          "qt-qtbase-lib",
+          "gcc-binary",
+          "fluent-bit-binary",
+          "wordpress-cli-binary",
+          "curl-binary",
+          "lighttpd-binary",
+          "proftpd-binary",
+          "zstd-binary",
+          "xz-binary",
+          "gzip-binary",
+          "sqlcipher-binary",
+          "jq-binary",
+          "chrome-binary",
+          "ffmpeg-binary",
+          "ffmpeg-library",
+          "ffmpeg-library",
+          "elixir-binary",
+          "elixir-library",
+          "istio-binary",
+          "istio-binary",
+          "grafana-binary",
+          "grafana-binary",
+          "envoy-binary",
+          "mongodb-binary",
+          "java-binary",
+          "java-jdb-binary"
+        ],
+        "dotnet": {
+          "dep-packages-must-claim-dll": true,
+          "dep-packages-must-have-dll": false,
+          "exclude-project-references": true,
+          "propagate-dll-claims-to-parents": true,
+          "relax-dll-claims-when-bundling-detected": true
+        },
+        "golang": {
+          "local-mod-cache-dir": "/home/vscode/go/pkg/mod",
+          "local-vendor-dir": "",
+          "main-module-version": {
+            "from-build-settings": true,
+            "from-contents": false,
+            "from-ld-flags": true
+          },
+          "proxies": [
+            "https://proxy.golang.org",
+            "direct"
+          ],
+          "search-local-mod-cache-licenses": false,
+          "search-local-vendor-licenses": false,
+          "search-remote-licenses": false,
+          "use-packages-lib": true
+        },
+        "java-archive": {
+          "include-indexed-archives": true,
+          "include-unindexed-archives": false,
+          "maven-base-url": "https://repo1.maven.org/maven2",
+          "maven-localrepository-dir": "/home/vscode/.m2/repository",
+          "max-parent-recursive-depth": 0,
+          "resolve-transitive-dependencies": false,
+          "use-maven-localrepository": false,
+          "use-network": false
+        },
+        "javascript": {
+          "include-dev-dependencies": false,
+          "npm-base-url": "https://registry.npmjs.org",
+          "search-remote-licenses": false
+        },
+        "linux-kernel": {
+          "catalog-modules": true
+        },
+        "nix": {
+          "capture-owned-files": false
+        },
+        "python": {
+          "guess-unpinned-requirements": false,
+          "pypi-base-url": "https://pypi.org/pypi",
+          "search-remote-licenses": false
+        }
+      },
+      "relationships": {
+        "exclude-binary-packages-with-file-ownership-overlap": true,
+        "package-file-ownership": true,
+        "package-file-ownership-overlap": true
+      },
+      "search": {
+        "scope": "squashed"
+      }
+    }
+  },
+  "schema": {
+    "version": "16.1.3",
+    "url": "https://raw.githubusercontent.com/anchore/syft/main/schema/json/schema-16.1.3.json"
+  }
+}

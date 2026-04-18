@@ -1,0 +1,38 @@
+{
+  "total_vulnerabilities": 2,
+  "vulnerabilities_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 2
+  },
+  "vulnerabilities": [
+    {
+      "package_name": "step-security/harden-runner",
+      "current_version": "v2.15.0",
+      "vuln_id": "GHSA-46g3-37rh-v698",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Egress Policy Bypass via DNS over HTTPS (DoH) in Harden-Runner (Community Tier)",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "step-security/harden-runner",
+      "current_version": "v2.15.0",
+      "vuln_id": "GHSA-g699-3x6g-wm3g",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Egress Policy Bypass via DNS over TCP in Harden-Runner (Community Tier)",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    }
+  ],
+  "grype_metadata": {
+    "grype_version": "unknown",
+    "db_location": "",
+    "scanned_path": "/workspaces/ciberseguridad_2026/data/repos/serve-index"
+  }
+}
